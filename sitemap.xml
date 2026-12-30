@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://weatherfrog.sebthe.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weatherfrog.sebthe.dev/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://weatherfrog.sebthe.dev/cs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weatherfrog.sebthe.dev/" />
+  </url>
+  <url>
+    <loc>https://weatherfrog.sebthe.dev/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weatherfrog.sebthe.dev/privacy/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://weatherfrog.sebthe.dev/cs/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weatherfrog.sebthe.dev/privacy/" />
+  </url>
+  <url>
+    <loc>https://weatherfrog.sebthe.dev/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weatherfrog.sebthe.dev/support/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://weatherfrog.sebthe.dev/cs/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weatherfrog.sebthe.dev/support/" />
+  </url>
+  <url>
+    <loc>https://weatherfrog.sebthe.dev/cs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weatherfrog.sebthe.dev/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://weatherfrog.sebthe.dev/cs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weatherfrog.sebthe.dev/" />
+  </url>
+  <url>
+    <loc>https://weatherfrog.sebthe.dev/cs/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weatherfrog.sebthe.dev/privacy/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://weatherfrog.sebthe.dev/cs/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weatherfrog.sebthe.dev/privacy/" />
+  </url>
+  <url>
+    <loc>https://weatherfrog.sebthe.dev/cs/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weatherfrog.sebthe.dev/support/" />
+    <xhtml:link rel="alternate" hreflang="cs" href="https://weatherfrog.sebthe.dev/cs/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weatherfrog.sebthe.dev/support/" />
+  </url>
+</urlset>
